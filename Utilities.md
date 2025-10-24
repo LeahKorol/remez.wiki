@@ -53,3 +53,7 @@ React context for managing user sessions globally.
 >
 >These helpers ensure a consistent experience and reduce duplication across components.  
 >Frontend utilities mainly handle form validation, session management, and user feedback, while the token service ensures secure API communication.
+
+
+
+<img width="500" height="350" alt="utilities_helpers" src="https://github.com/user-attachments/assets/fd419c0d-a583-41ea-a923-7fb4a387f367" />
