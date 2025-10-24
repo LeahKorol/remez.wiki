@@ -45,9 +45,8 @@ Handles high-performance, asynchronous processing of query analyses.
   3. FastAPI calculates ROR values and returns them to Django.  
   4. Django stores results in the database and triggers the email notification.
 
----
 
-### Notes
-
-- The frontend **never communicates directly with FastAPI**; all interactions go through Django.  
-- FastAPI is used solely for internal calculation and processing to optimize performance.  
+>### Notes
+>
+>- The frontend **never communicates directly with FastAPI**; all interactions go through Django.  
+>- FastAPI is used solely for internal calculation and processing to optimize performance.  
