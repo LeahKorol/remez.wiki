@@ -14,6 +14,7 @@
 - [Pages](Pages)
   - [Home Page](HomePage)
   - [Authentication & Login](Authentication)
+  - [Token Service & Automatic Refresh](Token-Service )
   - [User Profile](User-Profile)
   - [Query Forms & Analysis](Query-Forms)
   - [Email Notifications](Email-Notifications)
