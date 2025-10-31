@@ -12,7 +12,7 @@
   - [Component Diagram](Component-Diagram)
   - [Sequence Diagrams](Sequence-Diagrams)
 - [Pages](Pages)
-  - [Home Page] (Home)
+  - [Home Page](Home)
   - [Authentication & Login](Authentication)
   - [User Profile](User-Profile)
   - [Query Forms & Analysis](Query-Forms)
