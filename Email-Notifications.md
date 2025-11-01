@@ -18,7 +18,7 @@ All email logic is handled by **Django**, while **FastAPI** focuses solely on co
 
 
 ### Technical Workflow
-
+<img width="475" height="400" alt="Email delivered (SuccessFailure Notice)" src="https://github.com/user-attachments/assets/fa706ab4-065f-45e8-a4ca-d6404044c738" />
 
 ### Email Types & Content
 1. Registration Verification
@@ -52,9 +52,18 @@ PASSWORD_RESET_CONFIRM_REDIRECT_BASE_URL = os.getenv("PASSWORD_RESET_CONFIRM_RED
 > Note: Environment variables are stored securely using .env and never committed to GitHub.
 
 ### Integration Points
-| Event | Trigger | Description | Sent By |
-|--------|----------|--------------|----------|
-|  |  |  | |
-|  |  |  | |
-|  |  |  | |
-|  |  |  | |
+| Source| Responsibility| 
+|--------|----------|
+| **FastAPI**| Executes the analysis and updates PostgreSQL results. |  
+| **Django Signals / Tasks** | Detects completion and triggers appropriate email. |  
+| **SMTP** | Handles actual message delivery. | 
+
+
+### Example Email (Analysis Completed)
+<img width="1000" height="600" alt="צילום מסך 2025-11-01 203742" src="https://github.com/user-attachments/assets/a38f2347-decf-4a57-b19c-a223ce393836" />
+
+
+### Related Pages:
+- [User Profile](https://github.com/LeahKorol/remez/wiki/User-Profile)
+- [Main Routes Overview](https://github.com/LeahKorol/remez/wiki/Pages)
+- [Loading Page](Loading)
