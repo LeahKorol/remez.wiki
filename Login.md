@@ -147,7 +147,7 @@ Converts Django REST Framework error formats into a uniform string array for dis
 6. **Fallbacks** → `toast` notifications and inline messages
 
 ### Navigation Flow
-
+<img width="500" height="300" alt="ChatGPT Image Nov 5, 2025, 06_09_21 PM" src="https://github.com/user-attachments/assets/2b55c04e-d0ef-41e3-b107-e2bb4a7d8dcb" />
 
 
 ### File Info
