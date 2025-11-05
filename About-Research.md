@@ -40,3 +40,4 @@ This page provides **transparency**, **credibility**, and **context** for users 
 
 
 ### Navigation Flow
+<img width="300" height="500" alt="ChatGPT Image Nov 5, 2025, 06_39_47 PM" src="https://github.com/user-attachments/assets/cf471081-cde3-4827-ad7a-b99d4e7112d2" />
