@@ -124,7 +124,5 @@ User → /register
 
 
 ### Navigation Flow Diagram
-
-
-
+<img width="300" height="500" alt="ChatGPT Image Nov 5, 2025, 06_28_25 PM" src="https://github.com/user-attachments/assets/671508a7-96ce-477d-9640-ef97e3bc9e0d" />
 
