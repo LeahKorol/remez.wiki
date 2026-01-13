@@ -1,1 +1,2 @@
-![Component Diagram](https://github.com/user-attachments/assets/69303284-2404-4d7e-aa51-4883d190c3fd)
+
+<img width="426" height="632" alt="use-case-diagram" src="https://github.com/user-attachments/assets/ea4bd917-d81f-4478-baa4-eb31f72a0735" />
