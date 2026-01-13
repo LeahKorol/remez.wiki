@@ -31,11 +31,3 @@ You can use the sidebar to navigate through each section. Each page is designed 
 3. **Review Backend Services** – understand how Django handles authentication and query management, and how FastAPI performs analysis and notifications.
 4. **Learn the Utilities** – discover tools like form validation, toast notifications, and token handling.
 5. **Follow the Tutorials** – step-by-step guides for creating queries and interpreting analysis results.
-
-### Useful Links
-
-- [Component Diagram](ComponentDiagram) – visualize REMEZ architecture.
-- [Frontend Docs](Frontend) – detailed explanation of UI components.
-- [Backend Docs](Backend) – Django and FastAPI service details.
-- [Utilities](Utilities) – helper functions and contexts.
-- [Tutorials](Tutorials) – workflow guidance for users.
